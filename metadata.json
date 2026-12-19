@@ -1,0 +1,8 @@
+{
+  "name": "MILUNA OCR Translator",
+  "description": "Aplikasi web untuk membaca teks gambar manhwa dan manga lalu menerjemahkannya ke Bahasa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  /* Base Surfaces (White & Soft Rose-White) */
+  --miluna-bg: #ffffff;
+  --miluna-canvas: #fffcfe;
+  --miluna-surface: #fff7fa;
+  --miluna-surface-alt: #f8fbfe;
+
+  /* Primary: Soft Pink */
+  --miluna-pink-50: #fff5f8;
+  --miluna-pink-100: #fce7ef;
+  --miluna-pink-200: #f9cfe0;
+  --miluna-pink-300: #f3a8c6;
+  --miluna-pink-500: #d85a88;
+  --miluna-pink-600: #bf4472;
+  --miluna-pink-text: #7d2547;
+
+  /* Secondary Accent: Soft Baby Blue */
+  --miluna-blue-50: #f0f8fe;
+  --miluna-blue-100: #ddf0fc;
+  --miluna-blue-200: #bce0f7;
+  --miluna-blue-500: #4696c4;
+  --miluna-blue-text: #1b577a;
+
+  /* Additional Accent: Soft Lavender */
+  --miluna-lavender-50: #f5f3fc;
+  --miluna-lavender-100: #eae5f9;
+  --miluna-lavender-200: #d6ccf3;
+  --miluna-lavender-500: #7f67c2;
+  --miluna-lavender-text: #46337d;
+
+  /* Typography & Borders */
+  --miluna-ink: #272025;
+  --miluna-ink-muted: #665861;
+  --miluna-ink-subtle: #8c7c86;
+  --miluna-border: #f0dce4;
+  --miluna-border-strong: #e3c2cf;
+
+  /* Semantic States */
+  --miluna-success-bg: #effaf3;
+  --miluna-success-text: #1c6b3d;
+  --miluna-error-bg: #fef2f4;
+  --miluna-error-text: #a6263e;
+
+  /* Typography Families */
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--miluna-canvas);
+    color: var(--miluna-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
